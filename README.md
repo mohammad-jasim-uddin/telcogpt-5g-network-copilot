@@ -223,3 +223,14 @@ streamlit run app.py
 
 **Support the project**
 If TelcoGPT is useful to you, consider giving the repository a ⭐.
+
+****To Improve Next:** **
+- Upload PDF from Streamlit UI
+- Alarm log analyser
+- Severity classifier
+- LangGraph multi-agent workflow
+- Incident report PDF export
+- Login system
+- Docker deployment
+- GitHub Actions testing
+- Hugging Face Spaces deployment
