@@ -24,6 +24,29 @@ This project connects directly with:
 - Hugging Face endpoint mode
 - Clean GitHub-ready structure
 
+</> Markdown
+# TelcoGPT – 5G Network Operations Copilot
+TelcoGPT is a Hugging Face-powered RAG chatbot for telecom network operations. It helps engineers search telecom documents, explain alarms, troubleshoot LTE/5G issues, and generate incident support responses.
+
+## Features
+- Upload telecom knowledge documents
+- Hugging Face sentence embeddings
+- FAISS semantic search
+- Mistral-based answer generation
+- Streamlit chatbot interface
+- Source-based answers
+
+## Skills Demonstrated
+- Generative AI
+- Hugging Face
+- RAG
+- LangChain
+- FAISS Vector Database
+- Telecom Domain Knowledge
+- Prompt Engineering
+- Python Application Development
+</>
+
 ## Architecture
 
 ```text
@@ -164,39 +187,27 @@ Built a Hugging Face-powered Retrieval-Augmented Generation chatbot for telecom 
 
 Introducing TelcoGPT – 5G Network Operations Copilot
 
-I'm excited to share my AI engineering portfolio project, combining telecommunications expertise with Generative AI, Machine Learning and Agentic AI.
+I'm excited to share my AI engineering portfolio TelcoGPT – a 5G Network Operations Copilot using Hugging Face, LangChain, FAISS, and Streamlit.
 
-The project explores how artificial intelligence can support modern telecommunications network operations.
+The project helps telecom engineers:
+- Explain LTE/5G alarms
+- Troubleshoot RRC connection failures
+- Analyse packet loss issues
+- Search telecom documents using RAG
+- Generate incident support answers
 
-Key capabilities:
+This project combines my MSc in Mobile & Personal Communications with modern Generative AI engineering.
 
-🔹 Retrieval-Augmented Generation (RAG)
+#Tech Stack:
+Python | Hugging Face | LangChain | FAISS | Streamlit | RAG | LLMs
 
-🔹 5G network KPI analysis
-
-🔹 Machine learning-based fault classification
-
-🔹 Network anomaly detection
-
-🔹 Explainable AI using SHAP
-
-🔹 Multi-agent incident management
-
-🔹 Interactive Streamlit dashboards
-
-Technology stack: Python, LangChain, LangGraph, FAISS, Scikit-learn, XGBoost and Streamlit.
-
-This project demonstrates my interest in applying AI to real-world telecommunications and network operations challenges.
+#GenerativeAI #HuggingFace #Telecom #RAG #LangChain #AIEngineer #MLOps
 
 🔗 GitHub Repository: \[https://github.com/mohammad-jasim-uddin/telcogpt-5g-network-copilot\]
 
 I would welcome feedback, suggestions and collaboration from AI engineers, data scientists and telecommunications professionals.
 
 If you find this project useful, please consider giving it a ⭐ on GitHub.
-
-#ArtificialIntelligence #MachineLearning #GenerativeAI #AgenticAI #Telecommunications #5G #Python #DataScience #OpenSource #GitHub
-```
-```
 
 **Notes**
 
