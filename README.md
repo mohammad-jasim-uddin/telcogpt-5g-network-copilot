@@ -177,7 +177,6 @@ Put your telecom `.txt` or `.pdf` files inside the `data/` folder, then rebuild 
 python ingest.py
 ```
 
-</> Mermaid 
 flowchart TD
     A["5G Network Data"] --> B["Data Ingestion"]
     C["Telecom Knowledge Base"] --> D["Hugging Face RAG"]
@@ -193,6 +192,9 @@ flowchart TD
     M["MLflow Monitoring"] -.-> F
     N["Docker Deployment"] -.-> K
     O["GitHub Actions CI/CD"] -.-> N
+
+
+
 
 ## Syetem Architecture
 I designed TelcoGPT using a modular Retrieval-Augmented Generation architecture consisting of two main pipelines: document ingestion and query inference.
