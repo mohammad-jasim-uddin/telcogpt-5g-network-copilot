@@ -177,6 +177,30 @@ Put your telecom `.txt` or `.pdf` files inside the `data/` folder, then rebuild 
 python ingest.py
 ```
 
+</> Mermaid 
+flowchart TD
+    A["5G Network Data"] --> B["Data Ingestion"]
+    C["Telecom Knowledge Base"] --> D["Hugging Face RAG"]
+    B --> E["KPI Anomaly Detection"]
+    E --> F["ML Fault Classification"]
+    F --> G["LangGraph Incident Commander"]
+    D --> G
+    G --> H["Root Cause Analysis Agent"]
+    H --> I["Recommendation Agent"]
+    I --> J["Incident Report Generator"]
+    J --> K["FastAPI Backend"]
+    K --> L["Streamlit Dashboard"]
+    M["MLflow Monitoring"] -.-> F
+    N["Docker Deployment"] -.-> K
+    O["GitHub Actions CI/CD"] -.-> N
+
+## Syetem Architecture
+I designed TelcoGPT using a modular Retrieval-Augmented Generation architecture consisting of two main pipelines: document ingestion and query inference.
+During ingestion, telecom documents are loaded, divided into overlapping chunks and converted into 384-dimensional embeddings using a Hugging Face sentence-transformer model. These embeddings are stored in a FAISS vector database.
+During inference, a network engineer submits a question through Streamlit. The system retrieves the four most relevant document chunks using semantic similarity search. LangChain combines the retrieved context, user question and telecom-specific prompt before passing them to a Hugging Face language model.
+The application supports local and hosted model configurations and displays generated answers alongside retrieved source documents.
+The architecture separates presentation, configuration, document processing, vector storage and AI inference, making the application easier to maintain, test and extend.
+
 ## Portfolio CV Description
 
 **TelcoGPT – 5G Network Operations Copilot**  
