@@ -177,22 +177,6 @@ Put your telecom `.txt` or `.pdf` files inside the `data/` folder, then rebuild 
 python ingest.py
 ```
 
-flowchart TD
-    A["5G Network Data"] --> B["Data Ingestion"]
-    C["Telecom Knowledge Base"] --> D["Hugging Face RAG"]
-    B --> E["KPI Anomaly Detection"]
-    E --> F["ML Fault Classification"]
-    F --> G["LangGraph Incident Commander"]
-    D --> G
-    G --> H["Root Cause Analysis Agent"]
-    H --> I["Recommendation Agent"]
-    I --> J["Incident Report Generator"]
-    J --> K["FastAPI Backend"]
-    K --> L["Streamlit Dashboard"]
-    M["MLflow Monitoring"] -.-> F
-    N["Docker Deployment"] -.-> K
-    O["GitHub Actions CI/CD"] -.-> N
-
 
 
 
