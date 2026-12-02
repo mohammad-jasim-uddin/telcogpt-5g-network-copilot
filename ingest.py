@@ -1,9 +1,7 @@
-<<<<<<< HEAD
+
 # from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-=======
 from langchain.text_splitter import RecursiveCharacterTextSplitter
->>>>>>> 9a7dfa3b918563e9298158b2acf23f093c3d6ee6
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
 
