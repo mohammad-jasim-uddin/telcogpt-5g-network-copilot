@@ -36,6 +36,10 @@ This project connects directly with:
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+</> Markdown
+## System Architecture
+
+![TelcoGPT Architecture](docs/architecture.svg)
 
 
 ## Architecture and diagram in the docs folder
