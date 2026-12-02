@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telcogpt"
+version = "1.0.0"
+description = "AI-Powered 5G Network Operations Copilot"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+authors = [
+    {name = "Mohammad Jasim Uddin"}
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "plotly",
+    "streamlit",
+    "fastapi",
+    "uvicorn",
+    "openai",
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "langgraph",
+    "faiss-cpu",
+    "xgboost",
+    "shap",
+    "transformers>=4.41,<5",
+    "python-dotenv",
+    "pypdf",
+    "mlflow"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "black",
+    "ruff",
+    "mypy"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
