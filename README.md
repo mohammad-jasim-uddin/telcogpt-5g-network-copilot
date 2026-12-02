@@ -24,7 +24,6 @@ This project connects directly with:
 - Hugging Face endpoint mode
 - Clean GitHub-ready structure
 
-</> Markdown
 # TelcoGPT – 5G Network Operations Copilot
 TelcoGPT is a Hugging Face-powered RAG chatbot for telecom network operations. It helps engineers search telecom documents, explain alarms, troubleshoot LTE/5G issues, and generate incident support responses.
 
