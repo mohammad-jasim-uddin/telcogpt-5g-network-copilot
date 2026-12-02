@@ -4,17 +4,11 @@ from rag_pipeline import ask_telcogpt
 from src.utils import format_sources
 
 st.set_page_config(
-    page_title="TelcoGPT - 5G Network Operations Copilot",
-    page_icon="",
-    layout="wide",
+    page_title="TelcoGPT - 5G Network Operations Copilot", page_icon="", layout="wide",
 )
 
 st.title(" TelcoGPT – 5G Network Operations Copilot")
-    page_icon="📡",
-    layout="wide",
-)
 
-st.title("📡 TelcoGPT – 5G Network Operations Copilot")
 st.caption("Hugging Face + LangChain + FAISS + Streamlit portfolio project")
 
 with st.sidebar:
@@ -24,9 +18,11 @@ with st.sidebar:
         "It retrieves telecom knowledge from documents and generates practical troubleshooting answers."
     )
 
+
     st.subheader("Example Questions:")
 
     st.subheader("Example Questions")
+
     st.markdown(
         '''
         - What causes RRC connection failure?
