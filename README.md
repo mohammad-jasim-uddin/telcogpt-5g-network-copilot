@@ -26,6 +26,18 @@ This project connects directly with:
 - Hugging Face endpoint mode
 - Clean GitHub-ready structure
 
+
+</> Markdown
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![LangChain](https://img.shields.io/badge/LangChain-RAG-green)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-Transformers-yellow)
+![FAISS](https://img.shields.io/badge/VectorDB-FAISS-blue)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+
+
 ## Architecture and diagram in the docs folder
 
 - System Architecture 
