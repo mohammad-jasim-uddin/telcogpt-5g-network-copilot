@@ -2,14 +2,13 @@ from pathlib import Path
 
 from langchain_community.vectorstores import FAISS
 from langchain_huggingface import HuggingFaceEmbeddings, HuggingFaceEndpoint
-# from langchain.chains import RetrievalQA
 from langchain_classic.chains import RetrievalQA
-#from langchain.prompts import PromptTemplate
 from langchain_core.prompts import PromptTemplate
-from langchain.chains import RetrievalQA
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 from langchain_community.llms import HuggingFacePipeline
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM, pipeline
+
+
 
 from config import (
     VECTOR_DIR,
