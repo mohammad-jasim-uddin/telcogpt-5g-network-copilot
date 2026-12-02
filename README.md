@@ -45,7 +45,6 @@ TelcoGPT is a Hugging Face-powered RAG chatbot for telecom network operations. I
 - Telecom Domain Knowledge
 - Prompt Engineering
 - Python Application Development
-</>
 
 </> Mermaid
 flowchart TD
