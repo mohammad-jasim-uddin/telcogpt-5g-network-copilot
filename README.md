@@ -47,6 +47,23 @@ This project connects directly with:
 - Software-diagram 
 - architecture_diagram 
 
+flowchart TD
+    A["app.py<br/>Streamlit UI"] --> B["rag_pipeline.py<br/>RAG Engine"]
+    C["ingest.py<br/>Indexing Pipeline"] --> D["document_loader.py"]
+    D --> E["data/<br/>Telecom Documents"]
+    C --> F[("vectorstore/<br/>FAISS")]
+    B --> F
+    B --> G["prompts.py"]
+    B --> H["Hugging Face LLM"]
+    I["config.py"] --> B
+    I --> C
+    A --> J["utils.py"]
+    C --> J
+    K["tests/"] -.-> L["Project Structure"]
+    class A,E primary
+    class F success
+    class B,H info
+
 ## Skills Demonstrated
 - Generative AI
 - Hugging Face
