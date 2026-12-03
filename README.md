@@ -40,10 +40,8 @@ This project connects directly with:
 
 ![TelcoGPT Architecture](docs/architecture.svg)
 
-
-![TelcoGPT Architecture](docs/architecture_diagram.png)
-
-
+##Software module architecture.
+![TelcoGPT Architecture](docs/architecture.svg)
 
 ## Architecture and diagram in the docs folder
 
@@ -51,23 +49,8 @@ This project connects directly with:
 - Software-diagram 
 - architecture_diagram 
 
-</>Marmaid
-flowchart TD
-    A["app.py<br/>Streamlit UI"] --> B["rag_pipeline.py<br/>RAG Engine"]
-    C["ingest.py<br/>Indexing Pipeline"] --> D["document_loader.py"]
-    D --> E["data/<br/>Telecom Documents"]
-    C --> F[("vectorstore/<br/>FAISS")]
-    B --> F
-    B --> G["prompts.py"]
-    B --> H["Hugging Face LLM"]
-    I["config.py"] --> B
-    I --> C
-    A --> J["utils.py"]
-    C --> J
-    K["tests/"] -.-> L["Project Structure"]
-    class A,E primary
-    class F success
-    class B,H info
+##Future enterprise architecture
+![TelcoGPT Architecture](docs/architecture_diagram.png)
 
 ## Skills Demonstrated
 - Generative AI
