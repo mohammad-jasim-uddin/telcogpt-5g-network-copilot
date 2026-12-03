@@ -41,7 +41,7 @@ This project connects directly with:
 ![TelcoGPT Architecture](docs/architecture.svg)
 
 
-![TelcoGPT Architecture](docs/architecture.svg)
+![TelcoGPT Architecture](docs/architecture_diagram.png)
 
 
 
