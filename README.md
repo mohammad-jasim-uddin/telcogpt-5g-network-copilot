@@ -47,6 +47,7 @@ This project connects directly with:
 - Software-diagram 
 - architecture_diagram 
 
+</>Marmaid
 flowchart TD
     A["app.py<br/>Streamlit UI"] --> B["rag_pipeline.py<br/>RAG Engine"]
     C["ingest.py<br/>Indexing Pipeline"] --> D["document_loader.py"]
