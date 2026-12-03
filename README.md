@@ -40,8 +40,9 @@ This project connects directly with:
 
 ![TelcoGPT Architecture](docs/architecture.svg)
 
-##Software module architecture.
-![TelcoGPT Architecture](docs/architecture.svg)
+**Software module architecture
+**
+![TelcoGPT Architecture](docs/software-diagram.png)
 
 ## Architecture and diagram in the docs folder
 
@@ -50,6 +51,7 @@ This project connects directly with:
 - architecture_diagram 
 
 ##Future enterprise architecture
+
 ![TelcoGPT Architecture](docs/architecture_diagram.png)
 
 ## Skills Demonstrated
