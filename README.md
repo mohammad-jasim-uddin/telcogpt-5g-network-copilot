@@ -35,6 +35,7 @@ This project connects directly with:
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+Project overview:
 An AI-powered network operations assistant designed to support LTE and 5G troubleshooting through retrieval-augmented generation.
 
 ## System Architecture
