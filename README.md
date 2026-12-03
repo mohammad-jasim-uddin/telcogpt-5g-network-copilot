@@ -103,26 +103,58 @@ Streamlit Chatbot
 ```text
 telcogpt-5g-network-copilot/
 │
-├── app.py
-├── ingest.py
-├── rag_pipeline.py
-├── config.py
-├── requirements.txt
-├── README.md
-├── .env.example
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 │
 ├── data/
-│   └── sample_telecom_knowledge.txt
+│   ├── documents/
+│   ├── sample_alarms/
+│   └── sample_kpis/
 │
-├── vectorstore/
+├── docs/
+│   ├── architecture.svg
+│   ├── architecture.md
+│   ├── user_guide.md
+│   └── PORTFOLIO.md
+│
 ├── screenshots/
-├── src/
-│   ├── document_loader.py
-│   ├── prompts.py
-│   └── utils.py
+│   ├── dashboard.png
+│   ├── rag_chatbot.png
+│   ├── fault_analysis.png
+│   └── incident_commander.png
 │
-└── tests/
-    └── test_project_structure.py
+├── src/
+│   ├── rag/
+│   ├── agents/
+│   ├── ml/
+│   ├── analytics/
+│   ├── api/
+│   └── utils/
+│
+├── tests/
+│   ├── test_rag.py
+│   ├── test_ingestion.py
+│   ├── test_ml.py
+│   └── test_agents.py
+│
+├── notebooks/
+├── vectorstore/
+│   └── .gitkeep
+│
+├── app.py
+├── ingest.py
+├── config.py
+├── requirements.txt
+├── pyproject.toml
+├── Dockerfile
+├── docker-compose.yml
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+└── README.md
 ```
 
 ## Installation
