@@ -51,7 +51,6 @@ This project connects directly with:
 - architecture_diagram 
 
 ##Future enterprise architecture
-
 ![TelcoGPT Architecture](docs/architecture_diagram.png)
 
 ## Skills Demonstrated
