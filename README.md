@@ -41,6 +41,10 @@ This project connects directly with:
 ![TelcoGPT Architecture](docs/architecture.svg)
 
 
+![TelcoGPT Architecture](docs/architecture.svg)
+
+
+
 ## Architecture and diagram in the docs folder
 
 - System Architecture 
