@@ -1,13 +1,31 @@
 from pathlib import Path
 
-from langchain_community.vectorstores import FAISS
-from langchain_huggingface import HuggingFaceEmbeddings, HuggingFaceEndpoint
-from langchain_classic.chains import RetrievalQA
-from langchain_core.prompts import PromptTemplate
-from langchain_core.prompts import PromptTemplate
-from langchain_community.llms import HuggingFacePipeline
-from transformers import AutoTokenizer, AutoModelForSeq2SeqLM, pipeline
+import os
+import torch
 
+from dotenv import load_dotenv
+
+# Hugging Face Transformers
+from transformers import (
+    AutoTokenizer,
+    AutoModelForSeq2SeqLM,
+    AutoModelForCausalLM,
+    pipeline
+)
+
+# LangChain
+from langchain.chains import RetrievalQA
+from langchain_core.prompts import PromptTemplate
+from langchain_community.vectorstores import FAISS
+
+# Hugging Face integration
+from langchain_huggingface import (
+    HuggingFaceEmbeddings,
+    HuggingFacePipeline
+)
+
+# Text processing
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 
 from config import (
