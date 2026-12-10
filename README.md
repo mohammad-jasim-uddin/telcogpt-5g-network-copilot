@@ -3,6 +3,10 @@
 TelcoGPT is a portfolio-ready AI project for telecom network operations.  
 It uses Hugging Face embeddings, FAISS vector search, LangChain, and Streamlit to answer LTE/5G troubleshooting questions from telecom documents.
 
+## Live Demo button to GitHub
+
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
+
 ## Why This Project Is Strong
 
 This project connects directly with:
@@ -217,6 +221,8 @@ python ingest.py
 ```bash
 streamlit run app.py
 ```
+
+
 
 ## Example Questions
 ```text
