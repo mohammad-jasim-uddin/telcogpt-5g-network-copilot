@@ -5,8 +5,9 @@ It uses Hugging Face embeddings, FAISS vector search, LangChain, and Streamlit t
 
 ## Live Demo button to GitHub
 
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
+#(https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
 
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/)
 ## Why This Project Is Strong
 
 This project connects directly with:
