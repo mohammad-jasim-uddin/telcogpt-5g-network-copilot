@@ -249,6 +249,7 @@ python -m pip check
 ## Live Demo button to GitHub
 
 #(https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
+
 [![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/)
 
 ## Portfolio CV Description
