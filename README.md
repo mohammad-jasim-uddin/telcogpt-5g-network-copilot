@@ -3,11 +3,6 @@
 TelcoGPT is a portfolio-ready AI project for telecom network operations.  
 It uses Hugging Face embeddings, FAISS vector search, LangChain, and Streamlit to answer LTE/5G troubleshooting questions from telecom documents.
 
-## Live Demo button to GitHub
-
-#(https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
-
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/)
 ## Why This Project Is Strong
 
 This project connects directly with:
@@ -250,6 +245,11 @@ python -m pip install langchain-classic
 python -m pip install "transformers>=4.41,<5"
 python -c "import transformers; print(transformers.__version__)"
 python -m pip check
+
+## Live Demo button to GitHub
+
+#(https://telcogpt-5g-network-copilot-rstm3tca7kyaxqb6fpekne.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://telcogpt-5g-network-copilot-hvp2zxwt8wpg4pykrm7wdf.streamlit.app/)
 
 ## Portfolio CV Description
 
