@@ -308,3 +308,6 @@ If TelcoGPT is useful to you, consider giving the repository a ⭐.
 - Docker deployment
 - GitHub Actions testing
 - Hugging Face Spaces deployment
+
+ # MIT License
+ [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
